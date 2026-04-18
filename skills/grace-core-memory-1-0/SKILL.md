@@ -26,9 +26,10 @@ Use it when the goal is to **set up or verify a complete 1.0 memory foundation**
 
 1. If the user needs a fresh setup, run the installer.
 2. If a workspace already exists, back it up before overwrite.
-3. Let the installer preserve existing config and create a config backup before enabling the plugin.
-4. Validate the result after install or repair.
-5. Read references only when needed:
+3. Let the installer preserve existing config, install the WAL plugin template, and create a config backup before enabling the plugin.
+4. Let the installer also lay down `AGENTS.md` and `TOOLS.md` so the behavior layer is installed together with the file layer.
+5. Validate the result after install or repair.
+6. Read references only when needed:
    - architecture → `references/architecture.md`
    - compaction → `references/compaction.md`
    - recovery → `references/recovery.md`
@@ -38,12 +39,15 @@ Use it when the goal is to **set up or verify a complete 1.0 memory foundation**
 
 - layered markdown memory structure
 - `.session_states/` WAL workspace
+- `AGENTS.md` startup and memory protocol
+- `TOOLS.md` for environment-specific notes
 - `MEMORY.md`
 - `SESSION-STATE.md`
 - minimal daily / wisdom / knowledge scaffolding
 - a starter `session-compact.py`
 - a backup helper script
 - a minimal OpenClaw WAL plugin template
+- default plugin enablement in OpenClaw config
 
 ## Product boundary
 

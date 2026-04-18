@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 
 REQUIRED_WORKSPACE_FILES = [
+    'AGENTS.md',
+    'TOOLS.md',
     'MEMORY.md',
     'SESSION-STATE.md',
     '.session_states/README.md',

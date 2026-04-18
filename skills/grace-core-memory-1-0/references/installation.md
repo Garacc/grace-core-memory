@@ -29,6 +29,8 @@ python3 scripts/qa_grace_core_memory_1_0.py
 ## Installed components
 
 ### Workspace files
+- `AGENTS.md`
+- `TOOLS.md`
 - `MEMORY.md`
 - `SESSION-STATE.md`
 - `.session_states/README.md`
@@ -55,11 +57,12 @@ python3 scripts/qa_grace_core_memory_1_0.py
 
 ## Intended outcome
 
-After installation, the workspace has a usable 1.0 memory skeleton and a minimal WAL extension template that can:
+After installation, the workspace has a usable 1.0 memory skeleton, an explicit agent startup protocol, and a minimal WAL extension template that can:
 - append per-session logs
 - inject recent WAL into prompt assembly
 - inject pending task recovery context
 - record assistant responses
+- give the agent an `AGENTS.md` file that explains startup, write, compaction, and recovery behavior
 
 ## Important limitation
 

@@ -123,6 +123,12 @@ def main() -> int:
         second_install_result = json.loads(second_install.stdout)
         assert_true(bool(second_install_result['skipped']), 'Second install should skip existing files when --force is not used')
 
+        agents_md = workspace / 'AGENTS.md'
+        assert_true(agents_md.exists(), 'Installer did not create AGENTS.md')
+        agents_text = agents_md.read_text(encoding='utf-8')
+        assert_true('Session startup protocol' in agents_text, 'AGENTS.md is missing startup protocol guidance')
+        assert_true('.session_states/' in agents_text, 'AGENTS.md is missing WAL/session state guidance')
+
         validate = run([
             sys.executable,
             str(VALIDATOR),
