@@ -1,0 +1,9 @@
+{
+  "name": "grace-core-memory-1-0-wal",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimal Grace Core Memory 1.0 WAL plugin",
+  "openclaw": {
+    "extensions": ["./index.js"]
+  }
+}
